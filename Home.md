@@ -1,6 +1,6 @@
 # phloppy_0
 
-Some pictures showing one of the recent prototypes of emulator.
+Some pictures showing one of the recent prototypes of emulator (installed in an A600).
 
 Note two bodge wires - this connections are on the PCB now.
 
