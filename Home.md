@@ -28,3 +28,4 @@ Connection of SEL2 and SEL3 signals - method 1:
 
 Connection of SEL2 and SEL3 signals - method 2:
 ![sel2_sel3_b](https://github.com/piotr-wiszowaty/phloppy_0/blob/master/photos/sel2_sel3_b.jpg)
+---
